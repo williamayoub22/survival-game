@@ -56,17 +56,6 @@ survival game exe/
 Run the executable to play the game.
 
 
-## Built With
-
-- Unity
-- Blender
-
-## Notes
-
-This project is old and mainly being uploaded for archive/portfolio purposes.
-
-A lot of the code and design decisions were made while I was still learning game development, but I wanted to keep the project public because it shows how I started and how I approached building a game entirely on my own.
-
 ## Opening The Project
 
 Open the Unity project folder using the correct Unity version(use unity hub for easy install).
